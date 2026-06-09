@@ -1,0 +1,38 @@
+{
+  "master": 120,
+  "defaults": {
+    "Bass Boost": { "on": true, "params": { "Boost": 10 } }
+  },
+  "presets": [
+    {
+      "name": "Bass",
+      "master": 130,
+      "effects": {
+        "Bass Boost": { "on": true, "params": { "Frequency": 80, "Boost": 14 } },
+        "Sub Bass":   { "on": true, "params": { "Amount": 60 } }
+      }
+    },
+    {
+      "name": "Vocal",
+      "effects": {
+        "Compressor": { "on": true },
+        "De-Esser":   { "on": true },
+        "Reverb":     { "on": true, "params": { "Mix": 20 } }
+      }
+    },
+    {
+      "name": "Club",
+      "master": 125,
+      "effects": {
+        "Bass Boost":          { "on": true },
+        "Stereo Widener":      { "on": true },
+        "Loudness Maximizer":  { "on": true }
+      }
+    },
+    {
+      "name": "Clean",
+      "master": 100,
+      "effects": {}
+    }
+  ]
+}
